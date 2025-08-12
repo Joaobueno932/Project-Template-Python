@@ -1,0 +1,33 @@
+{
+  "app_name": "My Project",
+  "app_version": "0.1.0",
+  "debug": false,
+  "environment": "production",
+  "log_level": "INFO",
+  "log_format": "%(asctime)s - %(name)s - %(levelname)s - %(message)s",
+  "data_dir": "data",
+  "output_dir": "output",
+  "temp_dir": "temp",
+  "api_host": "localhost",
+  "api_port": 8000,
+  "api_timeout": 30,
+  "database_pool_size": 5,
+  "custom_settings": {
+    "feature_flags": {
+      "enable_caching": true,
+      "enable_metrics": false,
+      "enable_debug_mode": false
+    },
+    "limits": {
+      "max_file_size": 10485760,
+      "max_concurrent_requests": 100,
+      "request_timeout": 30
+    },
+    "integrations": {
+      "external_api_enabled": false,
+      "webhook_enabled": false,
+      "monitoring_enabled": true
+    }
+  }
+}
+

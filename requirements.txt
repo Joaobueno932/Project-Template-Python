@@ -1,0 +1,29 @@
+# Dependências principais do projeto
+# Instalar com: pip install -r requirements.txt
+
+# Configuração e logging
+pydantic>=2.0.0
+python-dotenv>=1.0.0
+
+# Utilitários
+click>=8.0.0
+rich>=13.0.0
+requests>=2.28.0
+
+# Data processing (opcional - descomente se necessário)
+# pandas>=2.0.0
+# numpy>=1.24.0
+
+# Database (opcional - descomente se necessário)
+# sqlalchemy>=2.0.0
+# alembic>=1.10.0
+
+# API/Web (opcional - descomente se necessário)
+# fastapi>=0.100.0
+# uvicorn>=0.20.0
+# flask>=2.3.0
+
+# Async (opcional - descomente se necessário)
+# aiohttp>=3.8.0
+# asyncio-mqtt>=0.13.0
+
